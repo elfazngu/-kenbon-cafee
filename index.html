@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ኬንቦን ካፌ - ሜኑ</title>
+    <style>
+        :root {
+            --primary-color: #e67e22;
+            --bg-color: #f9f9f9;
+            --card-bg: #ffffff;
+            --text-color: #2c3e50;
+            --accent-color: #27ae60;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80') no-repeat center center/cover;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.3rem;
+        }
+
+        header p {
+            margin: 10px 0 0;
+            font-size: 1.1rem;
+            color: #f1c40f;
+        }
+
+        .nav-container {
+            position: sticky;
+            top: 0;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            z-index: 1000;
+            padding: 10px 0;
+            overflow-x: auto;
+            white-space: nowrap;
+            text-align: center;
+        }
+
+        .nav-link {
+            display: inline-block;
+            padding: 8px 15px;
+            margin: 0 5px;
+            color: var(--text-color);
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 20px;
+            background: #f0f0f0;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+        }
+
+        .nav-link:hover {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .menu-section {
+            margin-bottom: 40px;
+            scroll-margin-top: 70px;
+        }
+
+        .section-title {
+            font-size: 1.6rem;
+            color: var(--primary-color);
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 8px;
+            margin-bottom: 20px;
+        }
+
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 15px;
+        }
+
+        .menu-item {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 15px 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-left: 4px solid var(--primary-color);
+        }
+
+        .item-name {
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        .item-price {
+            background-color: #fff3e0;
+            color: var(--primary-color);
+            font-weight: bold;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 1rem;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #2c3e50;
+            color: white;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            .menu-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ኬንቦን ካፌ</h1>
+        <p>የጥራት እና የጣዕም መገኛ!</p>
+    </header>
+
+    <div class="nav-container">
+        <a href="#qurs" class="nav-link">🍳 ቁርስ</a>
+        <a href="#msa" class="nav-link">🍛 ምሳ</a>
+        <a href="#pizza" class="nav-link">🍕 ፒዛ</a>
+        <a href="#burger" class="nav-link">🍔 በርገር</a>
+        <a href="#juice" class="nav-link">🍹 ጁስ</a>
+        <a href="#hot" class="nav-link">☕ ትኩስ</a>
+        <a href="#cold" class="nav-link">🥤 ቀዝቃዛ</a>
+    </div>
+
+    <div class="container">
+
+        <section id="qurs" class="menu-section">
+            <h2 class="section-title">🍳 1. ቁርስ (Breakfast)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">ስፔሻል ጨጨብሳ</span><span class="item-price">350 ETB</span></div>
+                <div class="menu-item"><span class="item-name">እንቁላል ባቩካዶ</span><span class="item-price">300 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስጋ እንጀራ ፍርፍር</span><span class="item-price">300 ETB</span></div>
+                <div class="menu-item"><span class="item-name">እንቁላል በስጋ</span><span class="item-price">250 ETB</span></div>
+                <div class="menu-item"><span class="item-name">አትክልት በ እንቁላል</span><span class="item-price">250 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፓስታ በእንቁላል</span><span class="item-price">250 ETB</span></div>
+                <div class="menu-item"><span class="item-name">እንቁላል ፍርፍር</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">እንቁላል ስልስ</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">እንቁላል በጎመን</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፍርማል ጨጨብሳ</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፍርፍር በአልንያድ</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ፉል</span><span class="item-price">170 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፉል በአቩካዶ</span><span class="item-price">170 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፉል በእንቁላል</span><span class="item-price">170 ETB</span></div>
+                <div class="menu-item"><span class="item-name">እንጀራ ፍርፍር</span><span class="item-price">150 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ዳቦ ፍርፍር</span><span class="item-price">150 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፍርማል ፉል</span><span class="item-price">150 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፓስታ በሰላጣ</span><span class="item-price">150 ETB</span></div>
+            </div>
+        </section>
+
+        <section id="msa" class="menu-section">
+            <h2 class="section-title">🍛 2. ምሳ (Lunch)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">ስፔሻል ክንፎ</span><span class="item-price">1000 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል አይነት</span><span class="item-price">750 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ክትፎ</span><span class="item-price">700 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ማህበራዊ</span><span class="item-price">600 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ጥብስ</span><span class="item-price">550 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፍርማል ጥብስ</span><span class="item-price">450 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፍርማል ማህበራዊ</span><span class="item-price">400 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ጥብስ ተፈራ</span><span class="item-price">400 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ተፈራ</span><span class="item-price">400 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፍርማል ጥብስ ተፈራ</span><span class="item-price">350 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ክትፎ በስጋ</span><span class="item-price">350 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስጋ በክትክት</span><span class="item-price">300 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፓስታ በስጋ</span><span class="item-price">300 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስጋ ፍርፍር</span><span class="item-price">280 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ሩዝ በስጋ</span><span class="item-price">250 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ራጉ</span><span class="item-price">250 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ፓስታ</span><span class="item-price">250 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ሩዝ በክትክት</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ምሰሶ</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ጎመን በስጋ</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">አትክልት በስጋ</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ክትፎ በጎመን</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቲማቲም በስጋ</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ተገረደ</span><span class="item-price">200 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፍርማል ጎመን ጥብስ</span><span class="item-price">170 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፓስታ በክትክት</span><span class="item-price">150 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቲማቲም ሰላጣ</span><span class="item-price">150 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቲማቲም ስልስ</span><span class="item-price">150 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ሸሮ</span><span class="item-price">150 ETB</span></div>
+            </div>
+        </section>
+
+        <section id="pizza" class="menu-section">
+            <h2 class="section-title">🍕 3. ፒዛ (Pizza)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">ስፔሻል ፒዛ</span><span class="item-price">500 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስጋ ፒዛ</span><span class="item-price">450 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቺዝ ፒዛ</span><span class="item-price">400 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቱና ፒዛ</span><span class="item-price">400 ETB</span></div>
+                <div class="menu-item"><span class="item-name">እንቁላል ፒዛ</span><span class="item-price">400 ETB</span></div>
+                <div class="menu-item"><span class="item-name">አትክልት ፒዛ</span><span class="item-price">350 ETB</span></div>
+            </div>
+        </section>
+
+        <section id="burger" class="menu-section">
+            <h2 class="section-title">🍔 4. በርገር እና ሳንድዊች (Burger & Sandwich)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">ከለብ ሳንድዊች</span><span class="item-price">500 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል በርገር</span><span class="item-price">450 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቺዝ በርገር</span><span class="item-price">350 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቢፍ በርገር</span><span class="item-price">350 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ሳንድዊች</span><span class="item-price">350 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቱና ሳንድዊች</span><span class="item-price">350 ETB</span></div>
+                <div class="menu-item"><span class="item-name">እንቁላል ሳንድዊች</span><span class="item-price">250 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ችብስ</span><span class="item-price">200 ETB</span></div>
+            </div>
+        </section>
+
+        <section id="juice" class="menu-section">
+            <h2 class="section-title">🍹 5. ጁስ (Juice)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">ስፔሻል ጁስ</span><span class="item-price">170 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ማንጎ ጁስ</span><span class="item-price">150 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፓፓያ ጁስ</span><span class="item-price">150 ETB</span></div>
+                <div class="menu-item"><span class="item-name">አቮካዶ ጁስ</span><span class="item-price">140 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፕሪስ ጁስ</span><span class="item-price">130 ETB</span></div>
+            </div>
+        </section>
+
+        <section id="hot" class="menu-section">
+            <h2 class="section-title">☕ 6. ትኩስ ነገሮች (Hot Drinks)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">ለሚን በወተት</span><span class="item-price">80 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፔሻል ሻይ</span><span class="item-price">80 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቶሙካ ቡና</span><span class="item-price">70 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ለውዝ</span><span class="item-price">70 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቼምባ</span><span class="item-price">70 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ማኪያቶ</span><span class="item-price">60 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስፕሪስ ሻይ</span><span class="item-price">50 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ብርቱካን ሻይ</span><span class="item-price">50 ETB</span></div>
+                <div class="menu-item"><span class="item-name">አናናስ ሻይ</span><span class="item-price">50 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ማንጎ ሻይ</span><span class="item-price">50 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ቅሽር ሻይ</span><span class="item-price">40 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ፍርማል ሻይ</span><span class="item-price">40 ETB</span></div>
+                <div class="menu-item"><span class="item-name">የጆንያ ቡና</span><span class="item-price">40 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ሻይ በሎሚ</span><span class="item-price">40 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ሞሬንጋ ሻይ</span><span class="item-price">30 ETB</span></div>
+            </div>
+        </section>
+
+        <section id="cold" class="menu-section">
+            <h2 class="section-title">🥤 7. ቀዝቃዛ መጠጦች እና ውሃ (Cold Drinks & Water)</h2>
+            <div class="menu-grid">
+                <div class="menu-item"><span class="item-name">ንጉስ</span><span class="item-price">70 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ስንቅ</span><span class="item-price">70 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ለሰለላ</span><span class="item-price">50 ETB</span></div>
+                <div class="menu-item"><span class="item-name">አምቦ ውሃ</span><span class="item-price">50 ETB</span></div>
+                <div class="menu-item"><span class="item-name">2 ሊትር ውሃ</span><span class="item-price">50 ETB</span></div>
+                <div class="menu-item"><span class="item-name">1 ሊትር ውሃ</span><span class="item-price">30 ETB</span></div>
+                <div class="menu-item"><span class="item-name">ግማሽ ሊትር ውሃ</span><span class="item-price">25 ETB</span></div>
+            </div>
+        </section>
+
+    </div>
+
+    <div class="footer">
+        <p>&copy; 2026 ሁሉም መብቱ የተጠበቀ ነው።</p>
+    </div>
+
+</body>
+</html>
